@@ -1,0 +1,6 @@
+.local/jwt
+**/.local/jwt
+.git
+**/__pycache__
+**/.pytest_cache
+**/.work
